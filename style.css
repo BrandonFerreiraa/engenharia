@@ -1,0 +1,351 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ body {
+     margin: 0;
+     font-family: Arial, sans-serif;
+     height: 100%;
+     display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+ }
+ main {
+    flex: 1;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2a2b46;
+  padding: 15px 40px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo img {
+  height: 60px;
+  width: auto;
+  transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+  transform: scale(1.50);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 25px;
+  transition: color 0.3s ease;
+  position: relative;
+  padding-left: 10px;
+  
+}
+
+nav a:hover {
+  color: #0077cc;
+  transform: scale(1.50);
+}
+
+.icones #instagram{
+  padding-right: 20px;
+}
+.icones #instagram :hover{
+  color: #C13584;
+  transform: scale(1.50);
+}
+
+.icones #link :hover{
+  color: #043eff;
+  transform: scale(1.50);
+}
+
+.icones a:hover {
+  transform: scale(1.2);
+  color: #ffffff;
+}
+
+ #conteudo img {
+     display: block;
+     margin: 15px auto;
+ }
+
+ #conteudo h1 {
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     font-weight: 500;
+     font-size: 40px;
+     letter-spacing: 0.5px;
+     line-height: 1.6;
+     color: #2e3047;
+     text-shadow: 1px 1px 2px rgb(84, 144, 255);
+     text-align: center;
+ }
+
+ #conteudo h3 {
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     font-weight: 500;
+     font-size: 30px;
+     letter-spacing: 0.5px;
+     line-height: 1.6;
+     color: #2e3047;
+     text-shadow: 1px 1px 2px rgb(84, 144, 255);
+     text-align: center;
+ }
+
+ #conteudo p {
+     font-family: 'Georgia', serif;
+     font-size: 1.1em;
+     line-height: 1.8;
+     color: #333;
+     max-width: 800px;
+     margin: 20px auto;
+     padding: 15px 20px;
+     background-color: #f9f9f9;
+     border-left: 4px solid #2a2b46;
+     border-radius: 8px;
+     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+     text-align: justify;
+ }
+
+ .rodape {
+     background-color: #2a2b46;
+     color: #f2f2f2;
+     padding: 20px;
+     text-align: center;
+ }
+
+ .rodape-conteudo {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     gap: 10px;
+     font-size: 15px;
+ }
+
+ .rodape .whatsapp {
+     color: #25d366;
+     text-decoration: none;
+     font-size: 20px;
+     display: flex;
+     align-items: center;
+     gap: 8px;
+ }
+
+ .rodape .whatsapp:hover {
+     text-decoration: underline;
+ }
+
+ .contato-conteudo {
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+.contato-conteudo h1 {
+  font-size: 36px;
+  color: #2a2b46;
+  margin-bottom: 20px;
+}
+
+.info-contato p {
+  font-size: 18px;
+  margin: 12px 0;
+  color: #333;
+}
+
+.info-contato i {
+  margin-right: 8px;
+  color: #2a2b46;
+}
+
+.info-contato a {
+  color: #2a2b46;
+  text-decoration: none;
+}
+
+.info-contato a:hover {
+  text-decoration: underline;
+}
+
+.redes-sociais {
+  margin-top: 20px;
+  font-size: 24px;
+  color: #2a2b46;
+}
+
+.redes-sociais #instagram :hover{
+ color: #C13584;
+}
+.redes-sociais #link :hover{
+ color: #043eff;
+}
+
+.mapa {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.carrossel-servicos {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.carrossel-servicos h2 {
+  margin-bottom: 20px;
+  color: #0077cc;
+}
+
+.carrossel {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 20px;
+  padding: 10px;
+}
+
+.card {
+  flex: 0 0 250px;
+  background: #0077cc;
+  color: white;
+  padding: 30px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  font-weight: bold;
+}
+
+.botoes {
+  margin-top: 20px;
+}
+
+.botoes button {
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  font-size: 24px;
+  padding: 10px 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  margin: 0 10px;
+  transition: background 0.3s;
+}
+
+.botoes button:hover {
+  background-color: #005fa3;
+}
+
+.descricao-servico {
+  margin-top: 30px;
+  text-align: left;
+  background: #f1f1f1;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.descricao-servico h3 {
+  color: #0077cc;
+  margin-bottom: 10px;
+}
+
+.descricao-servico p {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.descricao-servico img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-wrap: wrap;
+    padding: 10px 20px;
+    gap: 10px;
+    justify-content: center;
+  }
+
+  .logo img {
+    height: 45px;
+  }
+
+  nav.menu {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  nav.menu a {
+    font-size: 18px;
+  }
+
+  .icones {
+    display: flex;
+    gap: 10px;
+  }
+
+  #conteudo img {
+    width: 100%;
+    height: auto;
+  }
+
+  #conteudo h1 {
+    font-size: 26px;
+    padding: 0 10px;
+  }
+
+  #conteudo h3 {
+    font-size: 18px;
+    padding: 0 10px;
+  }
+
+  .rodape-conteudo {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .rodape .whatsapp {
+    font-size: 16px;
+  }
+
+  .carrossel {
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .card {
+    flex: 0 0 80%;
+  }
+
+  .botoes button {
+    font-size: 18px;
+  }
+  
+}
