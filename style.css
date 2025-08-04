@@ -16,7 +16,6 @@
     flex: 1;
 }
 
-/* HEADER */
 header {
   display: flex;
   justify-content: space-between;
@@ -57,7 +56,7 @@ nav a {
 }
 
 nav a:hover {
-  color: #0077cc;
+  color: #767c7e;
   transform: scale(1.50);
 }
 
